@@ -4,4 +4,4 @@
 
 `assets/` includes the locally supplied design-taste-frontend kit, with its original notices retained. Photographs have individual licenses in assets/img/credits.json and credits.html. Original project code outside these directories is MIT licensed.
 
-The existing-site concept, fictional Northgate name, services and areas were adapted from ray3242/web-agency/webagency/demo-plumber/index.html. No private leads, contact information, contracts or agency operational code are included.
+The existing-site concept, fictional Northgate name, services and areas were adapted from 1rayhan-r/web-agency/webagency/demo-plumber/index.html. No private leads, contact information, contracts or agency operational code are included.

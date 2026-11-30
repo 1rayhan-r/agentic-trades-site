@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {Engine} from '../runtime/engine.js';
 
-const base='https://ray3242.github.io/agentic-trades';
+const base='https://1rayhan-r.github.io/agentic-trades';
 const manifest={networks:[{name:'northgate'}]};
 test('extensionless site paths use their own manifest with or without a trailing slash',async(t)=>{
   const urls=[];

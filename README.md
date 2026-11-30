@@ -40,13 +40,13 @@ No install or build is required. Use a current browser. The browser fetches loca
 
 ## Deploy to GitHub Pages
 
-Publish this root on the main branch of a public repository and select **Settings → Pages → Deploy from branch → main / root**. Expected URL: https://ray3242.github.io/agentic-trades/. No build pipeline, backend or secret is required. Check the manifest and definition response headers for CORS. GitHub Pages supplies HTTPS.
+Publish this root on the main branch of a public repository and select **Settings → Pages → Deploy from branch → main / root**. Expected URL: https://1rayhan-r.github.io/agentic-trades/. No build pipeline, backend or secret is required. Check the manifest and definition response headers for CORS. GitHub Pages supplies HTTPS.
 
 ## Tests and limits
 
 Node tests exercise the real runner with a scripted model, including internal delegation and a grounded site action, plus draft normal/empty/error paths, validation and router policy. They do not prove a paid provider’s model quality. Browser verification uses a mock completion path without a real key, separately from production settings. Live BYOK calls require a visitor account; free-tier availability is provider-dependent. Cross-origin peer execution, cycle/private-context/budget enforcement are inherited runtime features and must not be described as newly proven by the focused tests.
 
-The existing website is the fictional plumber demonstration in ray3242/web-agency; services, area list and single-page request flow are retained, with a new visual system and agent layer. See NOTICE.md for attribution. Screenshots and design decisions are under docs/.
+The existing website is the fictional plumber demonstration in 1rayhan-r/web-agency; services, area list and single-page request flow are retained, with a new visual system and agent layer. See NOTICE.md for attribution. Screenshots and design decisions are under docs/.
 
 ## Submission
 
